@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+safetymonitor.db
+audit.log
+pipeline_outputs/
+.env
